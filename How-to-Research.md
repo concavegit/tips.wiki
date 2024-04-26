@@ -1,0 +1,11 @@
+This covers how to find the correct tool or techniques to do what you want. For example, if you are trying to do the latest work in VR, there may already be a library that does what you need. If you can't find that library, you will waste months either creating a custom algorithm that you need to maintain, or doing endless research. When researching, use the following procedure:
+
+1. Look up what you are trying to do in [Perplexity](perplexity.ai). For example, look up "I am trying to do <x>. What is the latest research on it? What libraries do what I need?". Remember to read the whole response. Sometimes, I miss good suggestions from Perplexity just because libraries with unfamiliar names do not catch my attention when skimming the answer. Avoid bias towards familiar names and pay attention to unfamiliar options. The free version of Perplexity gives incorrect answers often, so make sure you are using Perplexity Pro and set your [AI model](https://www.perplexity.ai/settings/account) to "Claude 3 Opus", which as of April 26th the best performing model. Feel free to use my [referral code](https://perplexity.ai/pro?referral_code=K2PRHQ3L) for Perplexity Pro. If you do not have Perplexity Pro, verify all perplexity outputs with your own Google searches.
+
+2. Search what you are trying to do on GitHub. The default search results are Repositories. Check if any of the repositories do what you need. Also click "Issues", "Pull Requests", "Discussions", and "Topics".
+
+3. Remember to check "Topics" from step 2. I have stumbled on the perfect tool for the job by accidentally checking a GitHub topic. Google and Perplexity won't check GitHub topics, so make sure to explore the repositories in related topics.
+
+4. If you know that there is a library that does something close to what you need, try looking up what you are trying to do in that library's Issues page. Oftentimes someone else had the same question as you and there will already be discussions on the topic.
+
+5. Optional, but try making a post on StackOverflow or other forum specific to your topic. I have sometimes found what I need just by researching how I should ask my question.
