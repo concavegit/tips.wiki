@@ -7,3 +7,5 @@
 4. If there is no risk of leaking intellectual property, create a question on the appropriate question-answer site such as StackOverflow, AWS Support, or Apple Developer.
 
 5. If you must reach out to your team, tell them what you tried and your best guess for what the solution is. You can share your Perplexity thread to give them even more context on what you tried and what else you can try.
+
+6. If you have a choice, use JetBrains IDEs over other alternatives. There are multiple times I have used VSCode for Python or Java projects where I spent hours debugging an issue just to find that PyCharm or IntelliJ would have detected those issues and warned me about them as I was writing the code. As someone who used Vim for almost two years before exclusively using Emacs for three years with a three-thousand line custom configuration, it is worth using IDEs professionally configured to help you detect issues.
