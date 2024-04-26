@@ -8,4 +8,6 @@ This covers how to find the correct tool or techniques to do what you want. For 
 
 4. If you know that there is a library that does something close to what you need, try looking up what you are trying to do in that library's GitHub Issues page. Oftentimes someone else had the same question as you and there will already be discussions on the topic.
 
+5. If you are looking for research rather than tools, try searching your topic on [Papers with Code](https://paperswithcode.com/) to get better understanding of similar work. You can upload papers that you find to Perplexity Pro and ask questions to understand the relevance of each result.
+
 5. Optional: try making a post on StackOverflow or other forum specific to your topic. I have sometimes found what I need just by researching how I should ask my question.
