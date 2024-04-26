@@ -1,1 +1,3 @@
-Welcome to the tips wiki!
+My value as a software engineer comes from my ability to find the right tool, debug issues, design systems, and plan projects. These topics may seem generic, but there are specific procedures that are responsible for my edge in those areas that I have learned from experience. Please check the pages on the right for these procedures.
+
+Feel free to create issues for suggestions on how I can improve my tips.
