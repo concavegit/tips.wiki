@@ -6,6 +6,6 @@ This covers how to find the correct tool or techniques to do what you want. For 
 
 3. Remember to check "Topics" from step 2. I have stumbled on the perfect tool for the job by accidentally checking a GitHub topic. Google and Perplexity won't check GitHub topics, so make sure to explore the repositories in related topics. GitHub topics has saved me months of work before.
 
-4. If you know that there is a library that does something close to what you need, try looking up what you are trying to do in that library's Issues page. Oftentimes someone else had the same question as you and there will already be discussions on the topic.
+4. If you know that there is a library that does something close to what you need, try looking up what you are trying to do in that library's GitHub Issues page. Oftentimes someone else had the same question as you and there will already be discussions on the topic.
 
 5. Optional, but try making a post on StackOverflow or other forum specific to your topic. I have sometimes found what I need just by researching how I should ask my question.
