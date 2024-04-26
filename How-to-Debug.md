@@ -2,7 +2,7 @@
 
 2. If you will need to write unit tests anyways, write a unit test and use a debugger to inspect the values of each variable at the problematic line. Refer to the existing tests in your code project for guidance on how to write your tests. Use the [PyCharm](https://www.jetbrains.com/pycharm/features/debugger.html) or equivalent IDE debugger to run your unit test. As someone who used to print debug, it is worth learning to use your IDE's debugger because you can stop program execution at any line and evaluate any line that you want there. Some debuggers even let you preview array data as pictures, which you cannot do with print debugging. Using your debugger is as easy as right-clicking the run test button next to your unit test and clicking the debug button in most IDEs. You can create breakpoints by clicking to the left of the line of code.
 
-3. Look at the stack trace in your error message and figure out the line in your code that is causing the issue.
+3. Look at the stack trace in your error message and figure out the line in your code that is causing the issue. Follow the stack trace to figure out what you expect the values of each variable to be at that line. Usually that helps me understand what could have happened.
 
 4. If there is no risk of leaking intellectual property, create a question on the appropriate question-answer site such as StackOverflow, AWS Support, or Apple Developer.
 
