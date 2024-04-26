@@ -4,7 +4,7 @@ This covers how to find the correct tool or techniques to do what you want. For 
 
 2. Search what you are trying to do on GitHub. The default search results are Repositories. Check if any of the repositories do what you need. Also click "Issues", "Pull Requests", "Discussions", and "Topics".
 
-3. Remember to check "Topics" from step 2. I have stumbled on the perfect tool for the job by accidentally checking a GitHub topic. Google and Perplexity won't check GitHub topics, so make sure to explore the repositories in related topics. GitHub topics has saved me months of work before.
+3. Remember to check "Topics" from step 2. Google and Perplexity won't check GitHub topics, so make sure to explore the repositories in related topics. GitHub Topics has shown me repositories that have saved me months of work.
 
 4. If you know that there is a library that does something close to what you need, try looking up what you are trying to do in that library's GitHub Issues page. Oftentimes someone else had the same question as you and there will already be discussions on the topic.
 
