@@ -6,4 +6,4 @@
 
 4. If there is no risk of leaking intellectual property, create a question on the appropriate question-answer site such as StackOverflow, AWS Support, or Apple Developer.
 
-4. If you must reach out to your team, tell them what you tried and your best guess for what the solution is. You can share your Perplexity thread to give them even more context on what you tried and what else you can try.
+5. If you must reach out to your team, tell them what you tried and your best guess for what the solution is. You can share your Perplexity thread to give them even more context on what you tried and what else you can try.
